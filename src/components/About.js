@@ -27,7 +27,7 @@ const About = () => {
         <div className="about-content">
           <div className="about-text">
             <div className="profile-image">
-              <img src="/profile-picture.jpg" alt="Asif Rahman" />
+              <img src="/new_pfp.jpg" alt="Asif Rahman" />
             </div>
             <p>
               During my time at Virginia Tech, I have been able to explore a wide range of methodologies in software 

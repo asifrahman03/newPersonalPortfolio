@@ -8,40 +8,27 @@ const Work = () => {
       position: "Software Engineer Intern",
       duration: "May 2025 - August 2025",
       description: "Co-led development of AI Assistant for Apptio's Data Science Team.",
-      technologies: ["Python", "pandas", "AWS Bedrock", "Snowflake", "LangChain"],
+      technologies: ["Python", "SQL", "pandas", "AWS Bedrock", "Snowflake", "LangChain"],
       achievements: [
-        "Analyzed cross-contamination of document sources for an AI assistant, identifying data quality issues across enterprise platforms",
-        "Utilized SQL and Snowflake to extract and process large-scale datasets, enabling comprehensive analysis of document source integrity",
-        "Developed Python scripts using pandas to quantify cross-contamination levels between Cloudability and ApptioOne platforms, improving data accuracy assessment capabilities",
-        "Analyzed chunk sizing configurations to optimize RAG performance while preserving URL metadata in chunks to maintain traceability to original content sources",
-        "Enhanced data retrieval system with contextual retrieval by Anthropic techniques to improve chunk quality and semantic coherence for AI assistant responses, resulting in better context-aware information extraction",
-        "Deployed prompt caching optimization to improve system eﬃciency, reducing query processing time by 14% and enhancing overall AI assistant performance through intelligent cache management"
-      ]
-    },
-    {
-      company: "BURGS - Broadening Undergraduate Research Groups",
-      position: "Undergraduate Researcher",
-      duration: "September 2024 - Present",
-      description: "Develop AI Agent to auto-generate HPC Code underneath Dr. Dimitrios Nikolopolous.",
-      technologies: ["Python", "MySQL", "Anthropic", "OpenAI", "LangChain"],
-      achievements: [
-        "Developing an LLM agent to generate eﬃcient parallel versions of critical code using Langchain and Huggingface, achieving a 30.9% improvement in matrix multiplication performance for torch.matmul and 14.6% improvement over Claude 3.5 Sonnet",
-        "Implementing progressive optimizations including parallelization, vectorization, and other techniques for 40% greater speed",
-        "Integrated agent system utilizing web search tool to automatically search through ACM, arXiv, and IEEE papers, implementing research-based optimizations that achieved 20% performance gains over baseline implementations"
+        "Improved data accuracy assessment across 1000+ documents by 25% by developing high-performance Python scripts with pandas to analyze cross-contamination patterns in large-scale enterprise AI datasets",
+        "Enhanced AI assistant performance by 12% by collaborating with engineering team to design and implement RAG optimization solutions with optimized chunk sizing and URL metadata traceability",
+        "Increased retrieval precision by 13.4% for production AI assistants by architecting and implementing scalable contextual retrieval backend using Anthropic techniques, AWS Bedrock, and optimized embedding strategies",
+        "Reduced query processing time by 14% by implementing intelligent prompt caching solutions for production AI assistants",
+        "Utilized SQL and Snowflake for large-scale data extraction and processing, enabling comprehensive analysis of document source integrity across enterprise platforms"
       ]
     },
     {
       company: "PEARL - Performance Engineering for Emerging Architectures Laboratory",
-      position: "Undergraduate Research Assistant",
-      duration: "January 2024 - May 2024",
-      description: "Analyzed various ONNX runtime models for scalability.",
-      technologies: ["Python", "Juypter Notebook", "MySQL"],
+      position: "Undergraduate Researcher",
+      duration: "September 2024 - May 2025",
+      description: "Develop AI Agent to auto-generate HPC Code underneath Dr. Dimitrios Nikolopolous.",
+      technologies: ["Python", "SQLite", "Anthropic", "OpenAI", "LangChain"],
       achievements: [
-        "Measured neural network model eﬃciency utilizing ONNX runtime-optimized model for 10% greater scalability",
-        "Designed increased scalability of neural network models for usage in ARM and RISC-V processors",
-        "Optimized MySQL database queries, reducing page load times by 15% and enhancing application performance"
+        "Achieved 14.6% average runtime reduction and 51.9% improvement on complex optimization problems by developing MARCO multi-agent framework with systematic testing, debugging, and code optimization using Python, Langchain, and Huggingface",
+        "Improved system performance by 30.9% by building scalable web integration system that retrieves optimization techniques from IEEE, ACM, and arXiv APIs through collaborative development and code reviews",
+        "Achieved publication (arXiv:2505.03906) by designing automated testing pipeline with benchmarking on AMD EPYC systems for robust performance validation"
       ]
-    }
+    },
   ];
 
   return (

@@ -4,6 +4,13 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
+      title: "Agent402 - Agentic Commerce USDC to Fiat",
+      description: "Agent 402 is a non-custodial platform for AI agent developers that abstracts away all of the complexities of crypto(smart contracts, token standards, delegation, onramp/offramp, gas fees - we sponsor those seamlessly) and provides an API standard to integrate us with your x402 stack in just one line of code",
+      technologies: ["React", "Typescript", "Supabase", "PostgreSQL", "Cloudflare", "Privy", "Peer (zkp2p)"],
+      image: "/agent402.png",
+      link: "https://agent402-hackfax.pages.dev"
+    },
+    {
       title: "InstaPC",
       description: "InstaPC is a cutting-edge platform that lets you instantly run multiple virtual PCs in your browser. With support for Windows, macOS, and Linux, you can effortlessly switch between operating systems from a single, user-friendly interface. Our integrated AI chatbot assists with VM configuration, ensuring you can easily set up the perfect environment for any task.",
       technologies: ["Next.js", "Docker", "TailwindCSS", "Express", "Groq"],
@@ -16,13 +23,6 @@ const Projects = () => {
       technologies: ["Python", "LangChain", "Streamlit", "MySQL"],
       image: "/marco-poster.png",
       link: "https://arxiv.org/abs/2505.03906"
-    },
-    {
-      title: "InterWork.ai",
-      description: "AI Chatbot app designed to help with interview preparation and learn more about different companies interview processes. Gives in-depth explanations and has multi-language support through mentioning of language desired.",
-      technologies: ["Next.js", "Groq", "Axios", "Fuse.js"],
-      image: "/interwork-ai.png",
-      link: "https://interview-prep-ai-nu.vercel.app/"
     }
   ];
 
@@ -45,7 +45,7 @@ const Projects = () => {
                     <span key={techIndex} className="tech-tag">{tech}</span>
                   ))}
                 </div>
-                <a href={project.link} className="project-link">
+                <a href={project.link} target='_blank' rel="noopener noreferrer" className="project-link">
                   View Project →
                 </a>
               </div>

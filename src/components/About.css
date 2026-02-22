@@ -67,6 +67,7 @@
   height: 200px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 70%;
   border: 4px solid #77C3B7;
   box-shadow: 0 8px 25px rgba(119, 195, 183, 0.3);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
