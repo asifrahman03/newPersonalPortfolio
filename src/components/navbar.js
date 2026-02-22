@@ -8,7 +8,7 @@ const Navbar = () => {
                 <div className="nav-background">
                     <ul className="nav-list">
                         <li className="nav-item active">
-                            <a href="#">Home</a>
+                            <a href="#home">Home</a>
                         </li>
                         <li className="nav-item">
                             <a href="#about">About</a>
