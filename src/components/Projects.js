@@ -4,6 +4,13 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
+      title: "ramadanly - elite discipline for salah and focus",
+      description: "in a world built to distract you, ramadanly acts like a digital accountability partner. when athan sounds, excuses end. your workflow hard-stops until you check: “i completed my salah and i'm returning with discipline”. Leverages geo-location and Aladhan API to get correct prayer times and athan times.",
+      technologies: ["Next.js", "Typescript", "Codex", "TailwindCSS", "Rest API"],
+      image: "/ramadanly.png",
+      link: "https://skill-deploy-qksz95ccr3.vercel.app"
+    },
+    {
       title: "Agent402 - Agentic Commerce USDC to Fiat",
       description: "Agent 402 is a non-custodial platform for AI agent developers that abstracts away all of the complexities of crypto(smart contracts, token standards, delegation, onramp/offramp, gas fees - we sponsor those seamlessly) and provides an API standard to integrate us with your x402 stack in just one line of code",
       technologies: ["React", "Typescript", "Supabase", "PostgreSQL", "Cloudflare", "Privy", "Peer (zkp2p)"],
